@@ -1,42 +1,33 @@
 # Tic-Tac-Toe AI
 
-A Python-based tic-tac-toe game with an AI opponent.  
-Built to practice algorithms, game logic, and basic AI decision-making.
+A command-line Tic-Tac-Toe game written in Python. The computer opponent uses the minimax algorithm to evaluate possible game states and select an optimal move.
 
-## 🎮 Features
+## Features
 
-- Play tic-tac-toe against the computer in the terminal (or basic UI if added)
-- Turn-based game loop with input validation
-- AI makes moves based on simple strategy (expandable to minimax / unbeatable)
+- Interactive terminal gameplay
+- Human player as `X` and AI opponent as `O`
+- Recursive minimax search
+- Input validation and win/draw detection
+- No third-party Python dependencies
 
-## 🛠 Tech Stack
+## Run the Game
 
-- Python 3
+```bash
+git clone https://github.com/maximowinfield/tic_tac_toe_ai.git
+cd tic_tac_toe_ai
+python ai_agent/tictactoe_agent.py
+```
 
-## 🚀 How to Run
+Enter a position from 1 through 9 when prompted.
 
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/maximowinfield/tic_tac_toe_ai.git
-   cd tic_tac_toe_ai
+## Project Structure
 
-Run the game (update filename if needed):
-python main.py
+- [`ai_agent/tictactoe_agent.py`](ai_agent/tictactoe_agent.py) — game loop, board logic, and minimax implementation.
+- [`ai_agent/README.md`](ai_agent/README.md) — detailed explanation of the algorithm and extension ideas.
 
-🧠 Possible AI Strategies
+## Concepts Demonstrated
 
-Random moves – basic implementation
-
-Rule-based strategy – block player, prioritize winning moves
-
-Minimax algorithm – make the AI unbeatable
-
-🎯 Purpose
-
-This project shows:
-
-Comfort with Python
-
-Implementing game logic and state
-
-Thinking in terms of algorithms and future AI enhancements
+- Game-state modeling
+- Recursive search
+- Adversarial decision-making
+- Algorithmic problem solving
